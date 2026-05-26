@@ -1,0 +1,58 @@
+#appHomeContainer {
+	height:550px;
+	background-color: coral;
+    border: 2px solid black;
+    color:bisque;
+}
+
+header{
+	height:12%;
+	border-bottom: 2px solid yellow;
+}
+
+header h2 {
+	color:wheat;
+	text-align: center;
+	
+}
+
+header a {
+    text-decoration: none;
+    color:white;
+    font-size:20px;
+}
+
+#name {
+	width:80%;
+	display:inline-block;
+}
+#log {
+	width:18%;
+	display:inline-block;
+	text-align: center;
+	text-decoration:underline;
+	color:white;
+}
+
+main{
+    height:70%;
+    border-bottom:2px solid green;
+    overflow:auto;
+    width:95%;
+    margin:auto;
+    background-color:#333333;
+    color:white;
+    padding:20px;
+}
+
+footer {
+  height:5%;  
+  border-top:2px solid green;
+  color:white;
+  clear:left;
+}
+
+footer h4 {
+	text-align: center;
+
+}

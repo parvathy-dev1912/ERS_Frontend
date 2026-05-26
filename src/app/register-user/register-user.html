@@ -1,0 +1,48 @@
+<div id="registerUserForm">
+   <table>
+      <tr>
+         <td><label for="username">Username:</label></td>
+         <td><input type="text" id="username" [(ngModel)]="newUser.userName" /></td>
+      </tr>
+      <tr>
+         <td><label for="password">Password:</label></td>
+         <td><input type="password" id="password" [(ngModel)]="newUser.pwd" /></td>
+      </tr>
+      <tr>
+         <td><label for="firstName">First Name:</label></td>
+         <td><input type="text" id="firstName" [(ngModel)]="newUser.fName" /></td>
+      </tr>
+      <tr>
+         <td><label for="lastName">Last Name:</label></td>
+         <td><input type="text" id="lastName" [(ngModel)]="newUser.lName" /></td>
+      </tr>
+      <tr>
+         <td><label for="role">Role:</label></td>
+         <td>
+            <select [(ngModel)]="newUser.role">
+               <option *ngFor="let role of roles" [value]="role">{{ role }}</option>
+            </select>
+         </td>
+      </tr>
+      <tr>
+         <td><label for="email">Email:</label></td>
+         <td><input type="email" id="email" [(ngModel)]="newUser.email" placeholder="Email" /></td>
+      </tr>
+      <tr>
+         <td><label for="manager">Manager:</label></td>
+         <td>
+            <select [(ngModel)]="newUser.mgrId">
+               <option *ngFor="let mgr of managers" [value]="mgr.userId">{{ mgr.userName }}</option>
+            </select>
+         </td>
+      </tr>
+      <tr>
+         <td colspan="2" style="text-align:center; padding-top:10px;">
+            <button (click)="registerUser()">Register User</button>
+         </td>
+         <td>
+            <button (click)="navigateHome()">Home</button>
+         </td>
+      </tr>
+   </table>
+</div>

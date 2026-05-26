@@ -1,0 +1,19 @@
+<h3> {{userMsg}} </h3>
+
+
+<div>
+    <input type="text" placeholder="Reason" [(ngModel)]="newReim.reason" />
+    <br><br>
+
+    <textarea rows="8" cols="100" type="text" placeholder="Comments" [(ngModel)]="newReim.comments"></textarea>
+    <br><br>
+
+    <input type="number" placeholder="Amount" [(ngModel)]="newReim.amount" />
+    <br><br>
+
+
+    <button (click)="applyReim()"> Apply </button>
+
+    <h2> {{msg}} </h2>
+ 
+</div>

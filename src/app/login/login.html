@@ -1,0 +1,13 @@
+
+<h2> Welcome to ERS </h2>
+
+<div>
+	<input type="text" placeholder="Enter userName" [(ngModel)]="user.userName" />  <br><br>
+
+	<input type="password" placeholder="Enter password" [(ngModel)]="user.pwd" />  <br><br>
+
+	<button (click)="login()" > login </button>
+
+	<br><br><hr>
+	<h3 id="respMsg"> {{msg}} </h3>
+</div>

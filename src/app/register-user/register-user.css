@@ -1,0 +1,23 @@
+#registerUserForm {
+    width: 400px;
+    margin: auto;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 5px;
+    background-color:yellow;
+    padding-top:5%;
+}
+
+table, tr, td, th {
+	border:0px solid red;
+}
+
+td, th {
+	padding:8px;
+	text-align: center;
+}
+
+
+tbody tr:nth-child(even) {
+    background-color: transparent;
+}

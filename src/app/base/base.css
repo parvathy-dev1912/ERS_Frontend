@@ -1,0 +1,65 @@
+#basePage {
+	height:550px;
+	background-color: maroon;
+}
+
+header{
+	height:12%;
+	border-bottom: 2px solid yellow;
+}
+
+header h2 {
+	color:#33ff00;
+	text-align: center;
+	
+}
+
+#name {
+	width:80%;
+	display:inline-block;
+}
+#logout {
+	width:18%;
+	display:inline-block;
+	text-align: center;
+	text-decoration:underline;
+	color:white;
+}
+
+#menu{
+   width:14%;
+   height:440px;
+   float:left;
+   border-right:2px solid yellow;
+   padding-left:20px;
+
+}
+#menu a {
+	color:white;
+	font-size:19px;
+	font-family: monospace;
+	font-weight: bold;
+	display:block;
+	padding-top:15px;
+}
+
+#content{
+	width:80%;
+	height:440px;
+	float:right;	
+	padding-top:10px;
+	padding-left: 50px;
+	color:white;
+}
+
+footer {
+  height:5%;  
+  border-top:2px solid green;
+  color:white;
+  clear:left;
+}
+
+footer h4 {
+	text-align: center;
+
+}

@@ -1,0 +1,21 @@
+
+#respMsg {
+	font-size:20px;
+	font-weight: bold;
+	color:red;
+}
+
+h2 {
+	text-align: center;
+	margin-top:0px;
+	padding-top:10px;
+}
+
+div{
+	width:50%;
+	margin:auto;
+	margin-top:150px;
+	text-align: center;
+	background-color: #a6de27;
+	padding:50px;
+}

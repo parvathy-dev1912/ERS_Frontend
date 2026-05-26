@@ -1,0 +1,28 @@
+
+<div id="rData" *ngIf="allReimsOfMgr.length > 0" >
+	<table>
+		<thead>
+			<tr>		    	
+				<th> expenseId</th><th> Reason </th><th> Comments </th><th> Amount </th>
+				<th> RaisedOn</th><th> Status </th><td> UserId </td>				
+			</tr>
+		</thead>
+		<tbody>
+		  <tr *ngFor="let r of allReimsOfMgr">
+		  	<td> {{r.expenseId}} </td><td> {{r.reason}} </td><td> {{r.comments}} </td><td> {{r.amount}} </td>
+		  	<td> {{r.raisedOn | date}} </td>
+		  	<td>  
+			  	<select [(ngModel)]="r.status" (change)="enableBtn(r)">
+			  		<option *ngFor="let a of actions"> {{a}} </option>	  			
+				</select> 		
+		  	</td>
+			<td> {{r.userId}} </td>
+		  </tr>
+		</tbody>
+	</table>
+
+	<button [disabled]="isDisabled" (click)="updateReims()" > Click to Update </button>
+	<hr>
+</div>
+
+	<h3> {{updateMsg}} </h3>

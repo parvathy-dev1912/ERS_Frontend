@@ -1,0 +1,48 @@
+/* You can add global styles to this file, and also import other style files */
+/* You can add global styles to this file, and also import other style files */
+input {
+	padding:5px;
+	text-align: center;
+	font-size:18px;
+	border-radius: 5px;
+}
+
+button {
+	padding:6px;
+	text-align: center;
+	font-size:19px;
+	background-color: blue;
+	color:white;
+	font-weight: bold;
+	border-radius: 5px;
+}
+
+body {
+	margin:0px;
+	padding:0px;
+}
+
+table {
+	width:70%;
+	margin:auto;
+}
+
+table, tr, td, th {
+	border:2px solid red;
+	border-collapse: collapse;
+}
+
+td, th {
+	padding:8px;
+	text-align: center;
+}
+
+thead {
+	background-color: yellow;
+	color:blue;
+}
+
+tbody tr:nth-child(even) {
+	background-color: green;
+
+}

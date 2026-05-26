@@ -1,0 +1,32 @@
+
+<div id="basePage">
+  <header>
+    <div id="name">
+      <h2> Employee Reimbursement System <b>{{userRole}}</b></h2>
+    </div>
+    <div id="logout">
+       <b (click)="logOut()" >  logOut  </b>
+    </div>
+  </header>
+  <main>
+  	 <div id="menu">
+      <div id="empMenu" *ngIf="userRole == 'employee'">
+    	 	 <a routerLink="empHome"> Home </a>
+    	 	 <a routerLink="applyReim"> ApplyReim </a>
+    	 	 <a routerLink="viewMyReim"> ViewMyReim </a>  	 	 
+      </div>
+      <div id="mgrMenu" *ngIf="userRole == 'manager'">
+         <a routerLink="mgrHome"> Home </a>
+         <a routerLink="resolveReim"> ResolveReim </a>
+         <a routerLink="viewAll"> ViewAllReim </a>       
+         <a routerLink="updateEmp"> UpdateProfile </a>    
+      </div>
+  	 </div>
+  	 <div id="content">
+  	 	  <router-outlet>  </router-outlet>
+  	 </div>
+  </main>
+  <footer>
+      <h4> @CopyRights &copy; Reserved  </h4>
+  </footer>
+</div>
